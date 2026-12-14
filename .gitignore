@@ -1,0 +1,10 @@
+# Working files never belong in this repository.
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+STATUS.md
+NOTES.md
+*.log
+__pycache__/
+target/
+out/
